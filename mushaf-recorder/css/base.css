@@ -1,0 +1,17 @@
+@font-face{font-family:"Amiri Quran";src:url(../fonts/amiri-quran.woff2) format("woff2");font-display:block}
+@font-face{font-family:"Reem Kufi";src:url(../fonts/reem-kufi.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Plex Ar";src:url(../fonts/plex-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Plex Ar";src:url(../fonts/plex-600.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Plex La";src:url(../fonts/plex-la-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Plex La";src:url(../fonts/plex-la-600.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{--paper:#f3f7f4;--card:#fff;--ink:#10231f;--soft:#546a63;--line:#d3dfd9;--teal:#0b6557;--on:#fff;--gold:#7f580f;--rec:#bd2b38;--hl:#d8ece5;--ok:#166d3c;--warn:#96580a;--q:"Amiri Quran","Amiri",serif;--k:"Reem Kufi","Plex Ar","Plex La",sans-serif;--u:"Plex Ar","Plex La",system-ui,"Segoe UI",Tahoma,sans-serif;color-scheme:light}
+:root[data-theme=dark]{--paper:#0b1513;--card:#132421;--ink:#e8f1ed;--soft:#97afa7;--line:#24403a;--teal:#5cc7b3;--on:#06231e;--gold:#dcb765;--rec:#ff6d77;--hl:#19403a;--ok:#6fd49b;--warn:#f0b35c;color-scheme:dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--paper:#0b1513;--card:#132421;--ink:#e8f1ed;--soft:#97afa7;--line:#24403a;--teal:#5cc7b3;--on:#06231e;--gold:#dcb765;--rec:#ff6d77;--hl:#19403a;--ok:#6fd49b;--warn:#f0b35c;color-scheme:dark}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1rem/1.7 var(--u)}
+button,select,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+[hidden]{display:none!important}
+.num{font-variant-numeric:tabular-nums;direction:ltr;unicode-bidi:isolate;display:inline-block}

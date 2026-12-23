@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>استماع | مسجّل المصحف</title>
+<meta name="description" content="صفحة استماع للتلاوات المسجلة، والآية مضيئة وقت قراءتها.">
+<meta name="theme-color" content="#0b6557">
+<link rel="icon" href="../icons/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="listen.css">
+</head>
+<body>
+<div class="top"><button id="index">السور</button><button id="theme" aria-label="الوضع الليلي أو النهاري">الإضاءة</button></div>
+<main id="main"></main>
+<div class="dock" id="dock" hidden><div>
+<div class="beads" id="beads" role="slider" tabindex="0" aria-label="موضع التلاوة" aria-valuemin="0"></div>
+<div class="row"><span class="time num" id="now">0:00</span>
+<div class="ctl">
+<button id="prev" aria-label="الآية السابقة"><svg viewBox="0 0 24 24"><path d="M6 5v14l9-7zM16 5h3v14h-3z"/></svg></button>
+<button id="go" class="go" aria-label="تشغيل"><svg viewBox="0 0 24 24"><path id="ico" d="M7 4v16l13-8z"/></svg></button>
+<button id="next" aria-label="الآية التالية"><svg viewBox="0 0 24 24"><path d="M18 5v14l-9-7zM5 5h3v14H5z"/></svg></button>
+</div><span class="time num" id="len">0:00</span></div>
+<div class="opts"><button id="rep" aria-pressed="false">كرّر الآية</button><button id="spd">السرعة ١</button><button id="slp" aria-pressed="false">مؤقت النوم</button><button id="shr">مشاركة</button></div>
+</div></div>
+<div class="list" id="list" hidden></div>
+<audio id="au" preload="auto"></audio>
+<script src="listen.js"></script>
+</body>
+</html>

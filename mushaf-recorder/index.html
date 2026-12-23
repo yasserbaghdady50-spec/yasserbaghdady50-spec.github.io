@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>مسجّل المصحف</title>
+<meta name="description" content="سجّل المصحف كاملا بصوتك، آية آية أو سورة متصلة، مع حفظ تلقائي وتنقية للصوت وتصدير جاهز للنشر. يعمل بدون إنترنت.">
+<meta name="theme-color" content="#0b6557">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self' blob: https://www.googleapis.com; worker-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="bar">
+<button id="where" type="button" class="where"><b id="sName">…</b><span id="sPos"></span></button>
+<button id="more" type="button" class="ic" aria-label="القائمة"></button>
+</header>
+<div class="thread" id="thread" role="progressbar" aria-label="تقدّم السورة" aria-valuemin="0" aria-valuemax="100"><i></i></div>
+<main id="text" class="text" tabindex="-1"><p class="load">جاري فتح المصحف…</p></main>
+<footer class="dock" id="dock">
+<div class="say" id="say" role="status" aria-live="polite"></div>
+<canvas id="wave" class="wave" aria-hidden="true"></canvas>
+<div id="keys" class="keys"></div>
+</footer>
+<div id="toast" class="toast" role="alert" hidden></div>
+<noscript>الأداة تحتاج تشغيل الجافاسكربت (JavaScript) في المتصفح.</noscript>
+<script type="module" src="js/ui/app.js"></script>
+</body>
+</html>
