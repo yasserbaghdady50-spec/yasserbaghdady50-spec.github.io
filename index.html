@@ -111,4 +111,4 @@ const area=document.getElementById('area'),density=document.getElementById('dens
 function calc(){const a=parseFloat(area.value)||0,d=parseFloat(density.value)||0,m=parseFloat(margin.value)||0;const amps=a*d*m/1000;result.textContent='Estimated current / التيار التقديري: '+amps.toFixed(2)+' A';}
 [area,density,margin].forEach(x=>x.addEventListener('input',calc));calc();
 </script>
-</body></html>
+<script src="/offer.js"></script></body></html>
